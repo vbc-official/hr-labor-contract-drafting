@@ -1,0 +1,17 @@
+{
+  "name": "hr-labor-contract-drafting",
+  "displayName": "Soạn thảo Hợp đồng lao động chuẩn Bộ luật Lao động",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hr-labor-contract-drafting",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Hợp đồng lao động chuẩn Bộ luật Lao động - soạn thảo, rà soát và chuẩn hóa Hợp đồng lao động (HĐLĐ) xác định thời hạn | AI Skill Nhân sự & BHXH",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hr-labor-contract-drafting cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hr-labor-contract-drafting"
+  ]
+}
